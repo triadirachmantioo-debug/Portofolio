@@ -1,0 +1,965 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>—Portofolio Full-stack Devloper—</title>
+    <link rel="stylesheet" href="portofolio.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"/>
+
+    <script src="portofolio.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+
+    </script>
+</head>
+<body class="bg-white text-dark antialiased selection:bg-lime selection:text-dark">
+
+<!--======================= 1. NAVBAR =====================-->
+<header class="header" id="navbar">
+  <div class="navbar-container">
+    <!-- Logo Brand -->
+    <a href="#" class="brand-logo">
+      <svg class="brand-icon" viewBox="0 0 36 36" fill="none" xmlns="http://w3.org" aria-hidden="true">
+        <path d="M18 0C18 11 25 18 36 18C25 18 18 25 18 36C18 25 11 18 0 18C11 18 18 11 18 0Z" fill="#191A23"/>
+      </svg>
+      <span class="brand-text">Web <span class="brand-text2">Development</span></span>
+    </a>
+
+    <!-- Navigasi Desktop -->
+    <nav class="main-nav">
+      <a href="#tentang" class="nav-link">Tentang</a>
+      <a href="#keahlian" class="nav-link">Keahlian</a>
+      <a href="#proyek" class="nav-link">Proyek</a>
+      <a href="#proses" class="nav-link">Proses</a>
+      <a href="#kontak" class="nav-cta">Hubungi Saya</a>
+    </nav>
+
+    <!-- Tombol Menu Mobile -->
+    <button id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" class="mobile-menu-btn">
+      <svg id="icon-menu" class="menu-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+      <svg id="icon-close" class="menu-icon hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Dropdown Menu Mobile -->
+  <div id="mobile-menu" class="mobile-menu">
+    <div class="mobile-menu-inner">
+      <a href="#tentang" class="mobile-link">Tentang</a>
+      <a href="#keahlian" class="mobile-link">Keahlian</a>
+      <a href="#proyek" class="mobile-link">Proyek</a>
+      <a href="#proses" class="mobile-link">Proses</a>
+      <a href="#kontak" class="mobile-link mobile-cta">Hubungi Saya</a>
+    </div>
+  </div>
+</header>
+
+<main>
+    <section id="tentang" class="hero-section">
+        <div class="hero-grid">
+
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Membangun Web End-to-End yang Cepat &amp; Scalable
+                </h1>
+                <p class="hero-desc">
+                    Helo! saya Triadi Rachamntio, seorang Full-Stack Developer yang merancang fontend modern, membagun REST API &amp; arsitektur database yang tangguh, hingga proses deploymaent ke server produksi.
+                </p>
+                <div class="hero-action">
+                    <a href="#proyek" class="hero-btn" >
+                        Lihat Proyek
+                    </a>
+                </div>
+            </div>
+
+                <!-- Right Content (Ilustrasi SVG) -->
+            <div class="hero-media">
+              <svg class="hero-illustration" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi arsitektur full-stack: dashboard browser terhubung ke server rack, database, dan node API">
+                   <!-- Elliptical orbital rings -->
+                    <ellipse cx="300" cy="255" rx="245" ry="95" transform="rotate(-12 300 255)" stroke="#191A23" stroke-width="1.5"/>
+                    <ellipse cx="305" cy="260" rx="252" ry="100" transform="rotate(-12 305 260)" stroke="#191A23" stroke-width="1.5" stroke-dasharray="8 8"/>
+
+                   <!-- Connection Lines (Data Flow) -->
+                    <path d="M270 180C325 180 345 145 405 145" stroke="#191A23" stroke-width="3" stroke-dasharray="6 6"/>
+                    <path d="M270 255H395" stroke="#191A23" stroke-width="3"/>
+                    <path d="M270 320C330 320 350 355 415 355" stroke="#191A23" stroke-width="3" stroke-dasharray="6 6"/>
+
+                   <!-- Browser Dashboard (Left) -->
+                 <g transform="translate(54, 130)">
+                    <rect x="6" y="6" width="230" height="220" rx="16" fill="#191A23"/>
+                    <rect x="0" y="0" width="230" height="220" rx="16" fill="#FFFFFF" stroke="#191A23" stroke-width="2.5"/>
+                    <path d="M0 16C0 7.16344 7.16344 0 16 0H214C222.837 0 230 7.16344 230 16V36H0V16Z" fill="#191A23"/>
+                    <circle cx="20" cy="18" r="5" fill="#B9FF66"/>
+                    <circle cx="36" cy="18" r="5" fill="#FFFFFF"/>
+                    <circle cx="52" cy="18" r="5" fill="#FFFFFF" fill-opacity="0.5"/>
+                    <text x="140" y="22" text-anchor="middle" fill="#B9FF66" font-size="10" font-weight="700" font-family="Space Grotesk, monospace">UI / FRONTEND</text>
+                    <!-- Dashboard Widgets -->
+                    <rect x="18" y="54" width="194" height="58" rx="10" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+                    <rect x="30" y="68" width="90" height="10" rx="4" fill="#191A23"/>
+                    <rect x="30" y="86" width="60" height="8" rx="4" fill="#191A23" fill-opacity="0.6"/>
+                    <rect x="150" y="66" width="46" height="34" rx="6" fill="#FFFFFF" stroke="#191A23" stroke-width="1.5"/>
+                    <!-- Mini bar chart -->
+                    <rect x="18" y="128" width="90" height="72" rx="10" fill="#F3F3F3" stroke="#191A23" stroke-width="2"/>
+                    <rect x="32" y="168" width="12" height="20" rx="2" fill="#191A23"/>
+                    <rect x="52" y="152" width="12" height="36" rx="2" fill="#B9FF66" stroke="#191A23" stroke-width="1.5"/>
+                    <rect x="72" y="160" width="12" height="28" rx="2" fill="#191A23"/>
+                    <!-- Mini list -->
+                    <rect x="122" y="128" width="90" height="72" rx="10" fill="#F3F3F3" stroke="#191A23" stroke-width="2"/>
+                    <rect x="134" y="144" width="66" height="8" rx="4" fill="#191A23"/>
+                    <rect x="134" y="160" width="52" height="8" rx="4" fill="#191A23" fill-opacity="0.5"/>
+                    <rect x="134" y="176" width="40" height="8" rx="4" fill="#B9FF66" stroke="#191A23" stroke-width="1"/>
+                 </g>
+
+                   <!-- API Node Badge (Center) -->
+                 <g transform="translate(292, 222)">
+                    <rect x="4" y="4" width="84" height="66" rx="14" fill="#191A23"/>
+                    <rect x="0" y="0" width="84" height="66" rx="14" fill="#B9FF66" stroke="#191A23" stroke-width="2.5"/>
+                    <text x="42" y="29" text-anchor="middle" fill="#191A23" font-size="14" font-weight="700" font-family="Space Grotesk, monospace">REST</text>
+                    <text x="42" y="48" text-anchor="middle" fill="#191A23" font-size="16" font-weight="700" font-family="Space Grotesk, monospace">API</text>
+                 </g>
+
+                   <!-- Server Rack (Top Right) -->
+                 <g transform="translate(402, 82)">
+                    <rect x="6" y="6" width="146" height="122" rx="14" fill="#191A23"/>
+                    <rect x="0" y="0" width="146" height="122" rx="14" fill="#292A32" stroke="#191A23" stroke-width="2.5"/>
+                    <!-- Rack Slot 1 -->
+                    <rect x="14" y="16" width="118" height="24" rx="6" fill="#FFFFFF" stroke="#191A23" stroke-width="1.5"/>
+                    <circle cx="28" cy="28" r="4" fill="#B9FF66" stroke="#191A23" stroke-width="1"/>
+                    <rect x="42" y="25" width="76" height="6" rx="3" fill="#191A23"/>
+                    <!-- Rack Slot 2 -->
+                    <rect x="14" y="49" width="118" height="24" rx="6" fill="#FFFFFF" stroke="#191A23" stroke-width="1.5"/>
+                    <circle cx="28" cy="61" r="4" fill="#B9FF66" stroke="#191A23" stroke-width="1"/>
+                    <rect x="42" y="58" width="60" height="6" rx="3" fill="#191A23"/>
+                    <!-- Rack Slot 3 -->
+                    <rect x="14" y="82" width="118" height="24" rx="6" fill="#B9FF66" stroke="#191A23" stroke-width="1.5"/>
+                    <text x="73" y="98" text-anchor="middle" fill="#191A23" font-size="11" font-weight="700" font-family="Space Grotesk, monospace">SERVER 200 OK</text>
+                 </g>
+
+                    <!-- Database Block (Bottom Right) -->
+                  <g transform="translate(410, 294)">
+                  <!-- Shadow -->
+                    <rect x="6" y="16" width="132" height="106" rx="20" fill="#191A23"/>
+                    <!-- Bottom Cylinder -->
+                    <path d="M0 32V98C0 112 29.5 122 66 122C102.5 122 132 112 132 98V32H0Z" fill="#FFFFFF" stroke="#191A23" stroke-width="2.5"/>
+                    <path d="M0 64C0 78 29.5 88 66 88C102.5 88 132 78 132 64" stroke="#191A23" stroke-width="2.5"/>
+                    <!-- Top Ellipse -->
+                    <ellipse cx="66" cy="32" rx="66" ry="22" fill="#B9FF66" stroke="#191A23" stroke-width="2.5"/>
+                    <text x="66" y="37" text-anchor="middle" fill="#191A23" font-size="13" font-weight="700" font-family="Space Grotesk, monospace">DATABASE</text>
+                    <text x="66" y="109" text-anchor="middle" fill="#191A23" font-size="11" font-weight="700" font-family="Space Grotesk, monospace">SQL / NoSQL</text>
+                  </g>
+
+                    <!-- Decorative 4-point Stars -->
+                    <path d="M136 62L144 82L164 90L144 98L136 118L128 98L108 90L128 82L136 62Z" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+                    <path d="M238 398L244 414L260 420L244 426L238 442L232 426L216 420L232 414L238 398Z" fill="#191A23"/>
+                    <circle cx="520" cy="242" r="10" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <section class="tech-section">
+      <ul class="tech-list">
+        <li class="tech-badge">HTML5</li>
+        <li class="tech-badge">CSS3</li>
+        <li class="tech-badge">JavaScript</li>
+        <li class="tech-badge">React</li>
+        <li class="tech-badge">Node.js</li>
+        <li class="tech-badge">Express</li>
+        <li class="tech-badge">SQL</li>
+        <li class="tech-badge">MongoDB</li>
+        <li class="tech-badge">Docker</li>
+        <li class="tech-badge">Git</li>
+      </ul>
+    </section>
+
+    <section id="keahlian" class="skills-section">
+
+      <div class="section-header">
+        <h2 class="section-title">Keahlian Full-Stack</h2>
+        <p class="section-desc">
+         Penguasaan menyeluruh dari antarmuka pengguna, logika server & API, manajemen database, hingga deployment di lingkungan produksi:
+        </p>
+      </div>
+    </section>
+
+
+  <div class="skills-grid">
+    <!-- Card 1: Frontend Engineering -->
+    <article class="skill-card card-grey">
+      <div class="card-content">
+        <div>
+          <h3 class="card-title">
+          <span class="highlight-lime">Frontend</span>
+          <span class="highlight-lime">Engineering</span>
+          </h3>
+          <p class="card-subtitle">React, Tailwind, Responsive UI</p>
+        </div>
+
+        <a href="#proyek" class="card-link">
+          <span class="link-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+           </svg>
+          </span>
+          <span class="link-text">Selengkapnya</span>
+        </a>
+       </div>
+
+       <div class="card-illustration">
+        <svg viewBox="0 0 210 170" fill="none">
+            <rect x="24" y="26" width="162" height="114" rx="14" fill="#FFFFFF" stroke="#191A23" stroke-width="2" />
+            <path d="M24 52H186" stroke="#191A23" stroke-width="2" />
+            <circle cx="42" cy="39" r="4" fill="#191A23" />
+            <circle cx="56" cy="39" r="4" fill="#191A23" />
+            <path d="M84 82L64 98L84 114M126 82L146 98L126 114M110 74L98 122" stroke="#191A23" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+         </div>
+    </article>
+        
+
+    <!-- Card 2: Backend & REST API -->
+    <article class="skill-card card-lime">
+      <div class="card-content">
+         <div>
+          <h3 class="card-title">
+            <span class="highlight-white">Backend &amp;</span>
+            <span class="highlight-white">REST API</span>
+          </h3>
+            <p class="card-subtitle subtitle-darker">Node.js, Express, GraphQL</p>
+        </div>
+
+        <a href="#proyek" class="card-link">
+            <span class="link-icon">
+             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+               <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+           </span>
+           <span class="link-text">Selengkapnya</span>
+        </a>
+      </div>
+
+      <div class="card-illustration">
+        <svg viewBox="0 0 210 170" fill="none">
+          <rect x="28" y="34" width="154" height="30" rx="8" fill="#FFFFFF" stroke="#191A23" stroke-width="2" />
+          <rect x="28" y="72" width="154" height="30" rx="8" fill="#191A23" />
+          <rect x="28" y="110" width="154" height="30" rx="8" fill="#FFFFFF" stroke="#191A23" stroke-width="2" />
+          <circle cx="48" cy="49" r="5" fill="#191A23" />
+          <circle cx="48" cy="87" r="5" fill="#B9FF66" />
+          <circle cx="48" cy="125" r="5" fill="#191A23" />
+         </svg>
+      </div>
+   </article>
+
+   <!-- Card 3: Database Architecture -->
+<article class="skill-card card-dark">
+  <div class="card-content">
+    <div>
+      <h3 class="card-title">
+        <span class="highlight-white">Database</span>
+        <span class="highlight-white">Architecture</span>
+      </h3>
+      <p class="card-subtitle subtitle-light">PostgreSQL, MongoDB, Redis</p>
+    </div>
+
+    <a href="#proyek" class="card-link link-light">
+      <span class="link-icon icon-light">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </span>
+      <span class="link-text">Selengkapnya</span>
+    </a>
+  </div>
+
+  <div class="card-illustration">
+    <svg viewBox="0 0 210 170" fill="none">
+      <path d="M46 48V122C46 134 72 144 105 144C138 144 164 134 164 122V48H46Z" fill="#292A32" stroke="#FFFFFF" stroke-width="2" />
+      <path d="M46 84C46 96 72 106 105 106C138 106 164 96 164 84" stroke="#FFFFFF" stroke-width="2" />
+      <ellipse cx="105" cy="48" rx="59" ry="18" fill="#B9FF66" stroke="#191A23" stroke-width="2" />
+    </svg>
+  </div>
+</article>
+
+<!-- Card 4: Auth & Security -->
+<article class="skill-card card-grey">
+  <div class="card-content">
+    <div>
+      <h3 class="card-title">
+        <span class="highlight-lime">Auth &amp;</span>
+        <span class="highlight-lime">Security</span>
+      </h3>
+      <p class="card-subtitle">JWT, OAuth 2.0, Enkripsi &amp; RBAC</p>
+    </div>
+
+    <a href="#proyek" class="card-link">
+      <span class="link-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </span>
+      <span class="link-text">Selengkapnya</span>
+    </a>
+  </div>
+
+  <div class="card-illustration">
+    <svg viewBox="0 0 210 170" fill="none">
+      <path d="M105 24L162 46V86C162 118 138 140 105 152C72 140 48 118 48 86V46L105 24Z" fill="#B9FF66" stroke="#191A23" stroke-width="2.5" />
+      <path d="M84 86L98 100L128 70" stroke="#191A23" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </div>
+</article>
+
+<!-- Card 5: DevOps & Deployment -->
+<article class="skill-card card-lime">
+  <div class="card-content">
+    <div>
+      <h3 class="card-title">
+        <span class="highlight-white">DevOps &amp;</span>
+        <span class="highlight-white">Deployment</span>
+      </h3>
+      <p class="card-subtitle subtitle-darker">Docker, CI/CD, Linux/VPS</p>
+    </div>
+
+    <a href="#proyek" class="card-link">
+      <span class="link-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </span>
+      <span class="link-text">Selengkapnya</span>
+    </a>
+  </div>
+
+  <div class="card-illustration">
+    <svg viewBox="0 0 210 170" fill="none">
+      <rect x="40" y="70" width="38" height="38" rx="6" fill="#FFFFFF" stroke="#191A23" stroke-width="2" />
+      <rect x="86" y="70" width="38" height="38" rx="6" fill="#191A23" />
+      <rect x="132" y="70" width="38" height="38" rx="6" fill="#FFFFFF" stroke="#191A23" stroke-width="2" />
+      <rect x="63" y="26" width="38" height="38" rx="6" fill="#FFFFFF" stroke="#191A23" stroke-width="2" />
+      <rect x="109" y="26" width="38" height="38" rx="6" fill="#FFFFFF" stroke="#191A23" stroke-width="2" />
+      <path d="M26 122H184" stroke="#191A23" stroke-width="4" stroke-linecap="round" />
+    </svg>
+  </div>
+</article>
+
+<!-- Card 6: Real-Time & Optimasi -->
+<article class="skill-card card-dark">
+  <div class="card-content">
+    <div>
+      <h3 class="card-title">
+        <span class="highlight-lime">Real-Time &amp;</span>
+        <span class="highlight-lime">Optimasi</span>
+      </h3>
+      <p class="card-subtitle subtitle-light">WebSockets, Caching, Load Performance</p>
+    </div>
+
+    <a href="#proyek" class="card-link link-light">
+      <span class="link-icon icon-light">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </span>
+      <span class="link-text">Selengkapnya</span>
+    </a>
+  </div>
+
+  <div class="card-illustration">
+    <svg viewBox="0 0 210 170" fill="none">
+      <path d="M40 124A65 65 0 0 1 170 124" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" />
+      <path d="M40 124A65 65 0 0 1 154 78" stroke="#B9FF66" stroke-width="10" stroke-linecap="round" />
+      <path d="M105 124L142 74" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" />
+      <circle cx="105" cy="124" r="10" fill="#B9FF66" />
+    </svg>
+  </div>
+</article>
+  </div>
+</section>
+
+
+<!-- ==================== 5. CTA BANNER ==================== -->
+<section class="cta-section">
+  <div class="cta-banner">
+    <div class="cta-content">
+      <h3 class="cta-title">
+        Siap membangun aplikasi web dari nol hingga produksi?
+      </h3>
+      <p class="cta-desc">
+        Dari perancangan skema database, pembuatan REST API, integrasi frontend modern, hingga deployment ke server. Mari diskusikan kebutuhan proyek Anda sekarang.
+      </p>
+      <div class="cta-action">
+        <a href="#kontak" class="cta-button">Diskusikan Proyek</a>
+      </div>
+    </div>
+
+    <!-- Right Custom Inline SVG Coding / Laptop / UI Illustration -->
+    <div class="cta-illustration">
+      <svg viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi coding laptop dan elemen antarmuka UI">
+        <!-- Elliptical orbital rings -->
+        <ellipse cx="300" cy="255" rx="240" ry="90" transform="rotate(-14 300 255)" stroke="#191A23" stroke-width="1.5"/>
+        <ellipse cx="305" cy="265" rx="250" ry="96" transform="rotate(-14 305 265)" stroke="#191A23" stroke-width="1.5" stroke-dasharray="8 8"/>
+
+        <!-- Floating Dots & Stars -->
+        <circle cx="96" cy="112" r="14" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+        <circle cx="510" cy="368" r="16" fill="#191A23"/>
+        <path d="M474 74L484 102L512 112L484 122L474 150L464 122L436 112L464 102L474 74Z" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+        <path d="M108 352L116 374L138 382L116 390L108 412L100 390L78 382L100 374L108 352Z" fill="#191A23"/>
+
+        <!-- Main Laptop Window -->
+        <g transform="translate(105, 130)">
+          <!-- Shadow offset -->
+          <rect x="8" y="8" width="380" height="232" rx="18" fill="#191A23"/>
+          <!-- Screen Body -->
+          <rect x="0" y="0" width="380" height="232" rx="18" fill="#FFFFFF" stroke="#191A23" stroke-width="2.5"/>
+          <!-- Window Header -->
+          <path d="M0 18C0 8.05888 8.05888 0 18 0H362C371.941 0 380 8.05888 380 18V38H0V18Z" fill="#191A23"/>
+          <circle cx="24" cy="19" r="6" fill="#B9FF66"/>
+          <circle cx="44" cy="19" r="6" fill="#FFFFFF"/>
+          <circle cx="64" cy="19" r="6" fill="#FFFFFF" fill-opacity="0.5"/>
+          <!-- Address / File Tab -->
+          <rect x="115" y="9" width="150" height="20" rx="6" fill="#292A32"/>
+          <text x="190" y="23" text-anchor="middle" fill="#B9FF66" font-size="11" font-family="Space Grotesk, monospace" font-weight="600">index.html — Tio.dev</text>
+
+          <!-- Code Lines inside Screen -->
+          <rect x="24" y="60" width="110" height="12" rx="4" fill="#B9FF66" stroke="#191A23" stroke-width="1.5"/>
+          <rect x="144" y="60" width="76" height="12" rx="4" fill="#191A23"/>
+          <rect x="44" y="84" width="160" height="10" rx="4" fill="#F3F3F3" stroke="#191A23" stroke-width="1.5"/>
+          <rect x="44" y="106" width="120" height="10" rx="4" fill="#191A23"/>
+          <rect x="174" y="106" width="90" height="10" rx="4" fill="#B9FF66" stroke="#191A23" stroke-width="1.5"/>
+          <rect x="44" y="128" width="195" height="10" rx="4" fill="#F3F3F3" stroke="#191A23" stroke-width="1.5"/>
+          <rect x="24" y="150" width="90" height="12" rx="4" fill="#191A23"/>
+
+          <!-- Live Preview Mini Card on Right Side of Screen -->
+          <rect x="262" y="56" width="96" height="150" rx="12" fill="#F3F3F3" stroke="#191A23" stroke-width="2"/>
+          <rect x="274" y="70" width="72" height="44" rx="6" fill="#B9FF66" stroke="#191A23" stroke-width="1.5"/>
+          <rect x="274" y="126" width="60" height="8" rx="4" fill="#191A23"/>
+          <rect x="274" y="142" width="44" height="8" rx="4" fill="#191A23" fill-opacity="0.45"/>
+          <rect x="274" y="168" width="72" height="24" rx="8" fill="#191A23"/>
+          <text x="310" y="184" text-anchor="middle" fill="#B9FF66" font-size="10" font-weight="700" font-family="Space Grotesk, sans-serif">RUN</text>
+        </g>
+
+        <!-- Laptop Base -->
+        <path d="M72 362H528L548 394H52L72 362Z" fill="#191A23"/>
+        <rect x="255" y="362" width="90" height="10" rx="4" fill="#B9FF66"/>
+
+        <!-- Floating Code Badge </> -->
+        <g transform="translate(56, 200)">
+          <rect x="4" y="4" width="78" height="58" rx="14" fill="#191A23"/>
+          <rect x="0" y="0" width="78" height="58" rx="14" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+          <text x="39" y="37" text-anchor="middle" fill="#191A23" font-size="24" font-weight="700" font-family="Space Grotesk, monospace">&lt;/&gt;</text>
+        </g>
+
+        <!-- Floating Terminal Badge >_ -->
+        <g transform="translate(464, 240)">
+          <rect x="4" y="4" width="72" height="58" rx="14" fill="#191A23"/>
+          <rect x="0" y="0" width="72" height="58" rx="14" fill="#FFFFFF" stroke="#191A23" stroke-width="2"/>
+          <text x="36" y="37" text-anchor="middle" fill="#191A23" font-size="22" font-weight="700" font-family="Space Grotesk, monospace">&gt;_</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 3. TECH STACK BAR ==================== -->
+<section class="tech-bar-section">
+  <ul class="tech-grid">
+    <li class="tech-item">
+      <span class="shape-square"></span>
+      <span>HTML5</span>
+    </li>
+    <li class="tech-item">
+      <span class="shape-circle"></span>
+      <span>CSS3</span>
+    </li>
+    <li class="tech-item">
+      <span class="shape-js">JS</span>
+      <span>JavaScript</span>
+    </li>
+    <li class="tech-item">
+      <span>C++</span>
+    </li>
+    <li class="tech-item">
+      <span>Python</span>
+    </li>
+    <li class="tech-item">
+      <span>Git</span>
+    </li>
+    <li class="tech-item">
+      <span>Figma</span>
+    </li>
+    <li class="tech-item">
+      <span>SVG Design</span>
+    </li>
+  </ul>
+</section>
+
+
+<!-- ==================== 6. PROYEK PILIHAN ==================== -->
+<section id="proyek" class="projects-section">
+  <!-- Section Header (menggunakan ulang class .section-header dari bagian sebelumnya) -->
+  <div class="section-header">
+    <h2 class="section-title">Proyek Pilihan</h2>
+    <p class="section-desc">
+      Studi kasus aplikasi full-stack yang mencakup antarmuka frontend, arsitektur backend, hingga manajemen database
+    </p>
+  </div>
+
+  <!-- Dark Rounded Container with 3 Columns -->
+  <div class="projects-container">
+    <div class="projects-grid">
+      <!-- Proyek 1: UrbanSole E-Commerce Platform -->
+      <article class="project-item">
+        <div class="project-body">
+          <span class="project-badge">UrbanSole E-Commerce</span>
+          <p class="project-desc">
+            Full-stack store dengan keranjang belanja, filter katalog, REST API, dan database transaksi yang terstruktur.
+          </p>
+          <p class="project-stack">React &bull; Node.js/Express &bull; PostgreSQL</p>
+        </div>
+        <a href="#kontak" class="project-link">
+          <span>Lihat studi kasus</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </article>
+
+      <!-- Proyek 2: TaskFlow SaaS Dashboard -->
+      <article class="project-item">
+        <div class="project-body">
+          <span class="project-badge">TaskFlow SaaS</span>
+          <p class="project-desc">
+            Aplikasi manajemen proyek real-time dengan autentikasi JWT, kolaborasi tim berbasis WebSockets, dan notifikasi instan.
+          </p>
+          <p class="project-stack">React &bull; Socket.io/JWT &bull; MongoDB</p>
+        </div>
+        <a href="#kontak" class="project-link">
+          <span>Lihat studi kasus</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </article>
+
+      <!-- Proyek 3: Sistem Informasi & Inventaris Web -->
+      <article class="project-item">
+        <div class="project-body">
+          <span class="project-badge">Sistem Inventaris Web</span>
+          <p class="project-desc">
+            Dashboard admin CRUD lengkap dengan fitur ekspor laporan PDF/CSV dan manajemen hak akses pengguna (RBAC).
+          </p>
+          <p class="project-stack">Tailwind &bull; Express REST &bull; PostgreSQL</p>
+        </div>
+        <a href="#kontak" class="project-link">
+          <span>Lihat studi kasus</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="proses" class="max-w-[1240px] mx-auto px-5 sm:px-8 lg:px-10 py-14 lg:py-20">
+  <!-- Section Header -->
+  <div class="flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-10 mb-14 lg:mb-16">
+    <h2 class="inline-block self-start bg-lime px-2.5 py-1 rounded-[7px] text-[36px] sm:text-[40px] font-medium leading-tight">
+      Proses Kerja
+    </h2>
+    <p class="text-[17px] sm:text-[18px] leading-[1.45] max-w-[340px]">
+      Langkah terstruktur dari ide awal hingga website siap diluncurkan
+    </p>
+  </div>
+
+  <!-- Interactive Accordion List -->
+  <div id="accordion-container" class="space-y-6 sm:space-y-7">
+    <!-- Items rendered by JavaScript -->
+  </div>
+</section>
+
+
+<section id="kontak" class="contact-section">
+  <!-- Section Header -->
+  <div class="section-header">
+    <h2 class="section-title">Hubungi Saya</h2>
+    <p class="section-subtitle">
+      Mari terhubung dan diskusikan proyek web atau kolaborasi berikutnya
+    </p>
+  </div>
+
+  <!-- Light Grey Rounded Form Container -->
+  <div class="contact-container">
+    <form id="contact-form" class="contact-form">
+      <!-- Radio Toggles -->
+      <div class="radio-group">
+        <label class="radio-custom">
+          <input type="radio" name="inquiryType" value="Diskusi Proyek Full-Stack" checked />
+          <span>Diskusi Proyek Full-Stack</span>
+        </label>
+        <label class="radio-custom">
+          <input type="radio" name="inquiryType" value="Rekrutmen & Kolaborasi" />
+          <span>Rekrutmen &amp; Kolaborasi</span>
+        </label>
+      </div>
+
+      <!-- Nama -->
+      <div class="form-group">
+        <label for="name" class="form-label">Nama</label>
+        <input
+          type="text"
+          id="name"
+          placeholder="Nama lengkap Anda"
+          class="form-input"
+        />
+      </div>
+
+      <!-- Email* -->
+      <div class="form-group">
+        <label for="email" class="form-label">Email*</label>
+        <input
+          type="email"
+          id="email"
+          required
+          placeholder="nama@email.com"
+          class="form-input"
+        />
+      </div>
+
+      <!-- Pesan* -->
+      <div class="form-group">
+        <label for="message" class="form-label">Pesan*</label>
+        <textarea
+          id="message"
+          required
+          rows="5"
+          placeholder="Ceritakan ide proyek atau kebutuhan website Anda..."
+          class="form-textarea"
+        ></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <div class="form-submit-wrapper">
+        <button type="submit" class="btn-submit">Kirim Pesan</button>
+      </div>
+
+      <!-- Inline Confirmation Feedback -->
+      <div id="form-feedback" class="form-feedback hidden toast-animate">
+        Terima kasih! Pesan Anda sudah terkirim. Saya akan segera membalasnya.
+      </div>
+    </form>
+
+    <!-- Decorative Radiating Star SVG Clipped on Right Edge -->
+    <div class="decorative-star-wrapper">
+      <svg viewBox="0 0 600 600" fill="none" class="decorative-star-svg">
+        <!-- Radiating Lines -->
+        <g stroke="#191A23" stroke-width="1">
+          <circle cx="300" cy="300" r="280" stroke-dasharray="6 10" />
+          <path d="M300 20V580M20 300H580M102 102L498 498M498 102L102 498M190 40L410 560M410 40L190 560M40 190L560 410M40 410L560 190" />
+        </g>
+        <!-- Large Black 4-Point Star -->
+        <path
+          d="M290 120C290 225 365 300 470 300C365 300 290 375 290 480C290 375 215 300 110 300C215 300 290 225 290 120Z"
+          fill="#191A23"
+        />
+        <!-- Smaller Lime 4-Point Star -->
+        <path
+          d="M165 365C165 405 195 435 235 435C195 435 165 465 165 505C165 465 135 435 95 435C135 435 165 405 165 365Z"
+          fill="#B9FF66"
+        />
+      </svg>
+    </div>
+  </div>
+</section>
+</main>
+
+
+
+<footer class="footer-section">
+  <div class="footer-container">
+    <!-- Top Row -->
+    <div class="footer-top">
+      <!-- White Logo -->
+      <a href="#" class="footer-logo">
+        <svg class="footer-logo-icon" viewBox="0 0 36 36" fill="none">
+          <path d="M18 0C18 11 25 18 36 18C25 18 18 25 18 36C18 25 11 18 0 18C11 18 18 11 18 0Z" fill="#FFFFFF" />
+        </svg>
+        <span class="footer-logo-text">Web <span class="brand-text2">Development</span></span>
+      </a>
+    </div>
+
+    <!-- Middle Row -->
+    <div class="footer-middle">
+      <!-- Contact Info -->
+      <div class="footer-contact">
+        <span class="footer-contact-badge">Kontak:</span>
+        <p>
+          Email: 
+          <a href="mailto:halo@tio.dev" class="contact-link">WebDevelopment@gmail.com</a>
+        </p>
+        <p>
+          GitHub: 
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-link">https://github.com/triadirachmantioo-debug</a>
+        </p>
+        <p>
+          Instagram: 
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="contact-link">Adalah pokoknya</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom Divider & Copyright -->
+</footer>
+
+<!-- Toast Container -->
+<div id="toast" class="toast-container hidden toast-animate">
+  <p id="toast-message" class="toast-text"></p>
+</div>
+
+</body>
+<script>
+(() => {
+  const menuBtn = document.getElementById("mobile-menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+  const iconMenu = document.getElementById("icon-menu");
+  const iconClose = document.getElementById("icon-close");
+  const mobileLinks = document.querySelectorAll(".mobile-link");
+
+  if (menuBtn && mobileMenu) {
+    const setMenuState = (isOpen) => {
+      mobileMenu.classList.toggle("open", isOpen);
+      menuBtn.classList.toggle("is-active", isOpen);
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+
+      if (iconMenu) iconMenu.classList.toggle("hidden", isOpen);
+      if (iconClose) iconClose.classList.toggle("hidden", !isOpen);
+    };
+
+    const toggleMenu = () => {
+      const isOpen = !mobileMenu.classList.contains("open");
+      setMenuState(isOpen);
+    };
+
+    menuBtn.addEventListener("click", toggleMenu);
+
+    mobileLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        if (mobileMenu.classList.contains("open")) {
+          setMenuState(false);
+        }
+      });
+    });
+
+    document.addEventListener("click", (e) => {
+      const target = e.target;
+      if (!(target instanceof Element)) return;
+
+      const isInsideMenu =
+        menuBtn.contains(target) || mobileMenu.contains(target);
+
+      if (!isInsideMenu && mobileMenu.classList.contains("open")) {
+        setMenuState(false);
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && mobileMenu.classList.contains("open")) {
+        setMenuState(false);
+        menuBtn.focus();
+      }
+    });
+  }
+})();
+
+(() => {
+  const prosesData = [
+    {
+      step: "01",
+      title: "Obrolan Awal & Konsultasi",
+      duration: "1x pertemuan (±60 menit) atau lebih",
+      summary:
+      "Menetukan tujuan usaha, siapa target pembelinya, fitur yang wajib ada, dan batas pengerjaan.",
+      deliverables: ["Brief proyek", "Riset kompetitor", "Sitemap & estimasi waktu"],
+    },
+    {
+      step: "02",
+      title: "Perancangan Tampilan & Alur",
+      duration: "3–5 Hari",
+      summary:
+  "Sebelum masuk ke tahap pembuatan kode, kami membuat gambaran kasar hingga desain jadi agar Anda bisa melihat bentuk akhir website lebih awal. Tujuannya agar website tidak hanya terlihat menarik dan selaras dengan identitas bisnis Anda, tetapi juga nyaman digunakan oleh pengunjung dari berbagai perangkat.",
+      deliverables: [
+        "Low-fidelity wireframe",
+        "High-fidelity UI kit",
+        "Prototype interaktif",
+      ],
+    },
+    {
+      step: "03",
+      title: "Bikin Website Jalan",
+      duration: "5–10 Hari",
+      summary:
+  "Di sini desain tadi mulai disulap jadi website beneran yang bisa dibuka enak di HP, tablet, atau laptop. Kami bikin loading-nya ngebut biar pengunjung nggak keburu kabur, terus nyambungin bagian-bagian pentingnya—kayak form chat, penyimpanan data, atau fitur lain yang kamu butuhin.",
+      deliverables: ["Frontend & backend", "CMS / API integration", "Optimasi SEO dasar"],
+    },
+    {
+      step: "04",
+      title: "Uji Coba & Perapihan Akhir",
+      duration: "2–3 Hari",
+      summary:
+    "Memastikan situs berjalan lancar di berbagai HP dan laptop, loading cepat, data aman, serta merapikan detail kecil sebelum dirilis.",
+      deliverables: ["Checklist QA", "Perbaikan bug & UI", "Laporan kecepatan"],
+    },
+    {
+      step: "05",
+      title: "Peluncuran ",
+      duration: "1–2 Hari",
+      summary:
+  "Menaikkan situs ke alamat resmi, mengaktifkan keamanan gembok dan pencatat pengunjung, serta menyerahkan panduan cara pakainya.",
+      deliverables: [
+        "Deployment produksi",
+        "Panduan pengelolaan",
+        "Masa garansi & support",
+      ],
+    },
+  ];
+
+  const container = document.getElementById("accordion-container");
+  if (!container) return;
+
+  const escapeHtml = (value) =>
+    String(value)
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;")
+      .replaceAll("'", "&#39;");
+
+  const setAccordionItemState = (trigger, isExpanded) => {
+    const panelId = trigger.getAttribute("aria-controls");
+    const panel = panelId ? document.getElementById(panelId) : null;
+    const icon = trigger.querySelector("[data-accordion-icon]");
+
+    trigger.setAttribute("aria-expanded", String(isExpanded));
+
+    if (panel) {
+      panel.classList.toggle("grid-rows-[1fr]", isExpanded);
+      panel.classList.toggle("opacity-100", isExpanded);
+      panel.classList.toggle("grid-rows-[0fr]", !isExpanded);
+      panel.classList.toggle("opacity-0", !isExpanded);
+    }
+
+    if (icon) {
+      icon.classList.toggle("rotate-45", isExpanded);
+      icon.classList.toggle("bg-lime", isExpanded);
+      icon.classList.toggle("border-lime", isExpanded);
+    }
+  };
+
+  container.innerHTML = prosesData
+    .map((item, index) => {
+      const isFirst = index === 0;
+      const safeStep = escapeHtml(item.step);
+      const panelId = `proses-panel-${safeStep}`;
+      const btnId = `proses-btn-${safeStep}`;
+
+      const deliverablesHtml = item.deliverables
+        .map(
+          (d) => `
+            <span class="inline-flex items-center px-3 py-1 rounded-[6px] bg-lime/40 text-[13px] font-medium text-black">
+              ${escapeHtml(d)}
+            </span>
+          `
+        )
+        .join("");
+
+      return `
+        <div class="rounded-[14px] border border-black/15 bg-white overflow-hidden transition-colors">
+          <button
+            id="${btnId}"
+            type="button"
+            aria-expanded="${isFirst}"
+            aria-controls="${panelId}"
+            data-accordion-trigger
+            class="w-full flex items-center justify-between gap-4 px-5 sm:px-7 py-5 sm:py-6 text-left hover:bg-black/[0.02] transition-colors"
+          >
+            <div class="flex items-center gap-4 sm:gap-6 min-w-0">
+              <span class="inline-flex items-center justify-center shrink-0 w-10 h-10 rounded-[8px] bg-lime text-[15px] font-semibold">
+                ${safeStep}
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-[20px] sm:text-[23px] font-medium leading-snug truncate">
+                  ${escapeHtml(item.title)}
+                </h3>
+                <p class="text-[13px] sm:text-[14px] text-black/60 mt-0.5">
+                  Estimasi: ${escapeHtml(item.duration)}
+                </p>
+              </div>
+            </div>
+
+            <span
+              data-accordion-icon
+              class="shrink-0 w-9 h-9 rounded-full border border-black/15 flex items-center justify-center text-[20px] font-medium transition-transform duration-200 ${
+                isFirst ? "rotate-45 bg-lime border-lime" : ""
+              }"
+              aria-hidden="true"
+            >
+              +
+            </span>
+          </button>
+
+          <div
+            id="${panelId}"
+            role="region"
+            aria-labelledby="${btnId}"
+            data-accordion-panel
+            class="${
+              isFirst ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+            } grid transition-[grid-template-rows,opacity] duration-300 ease-out"
+          >
+            <div class="overflow-hidden">
+              <div class="px-5 sm:px-7 pb-6 pt-1 border-t border-black/10 space-y-4">
+                <p class="text-[16px] leading-[1.6] text-black/80 max-w-[760px]">
+                  ${escapeHtml(item.summary)}
+                </p>
+                <div class="flex flex-wrap gap-2">
+                  ${deliverablesHtml}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    })
+    .join("");
+
+  container.addEventListener("click", (e) => {
+    const target = e.target;
+    if (!(target instanceof Element)) return;
+
+    const trigger = target.closest("[data-accordion-trigger]");
+    if (!trigger) return;
+
+    const isExpanded = trigger.getAttribute("aria-expanded") === "true";
+
+    // Tutup item lain agar fokus
+    container
+      .querySelectorAll("[data-accordion-trigger]")
+      .forEach((otherBtn) => {
+        if (otherBtn !== trigger) {
+          setAccordionItemState(otherBtn, false);
+        }
+      });
+
+    // Toggle item yang diklik
+    setAccordionItemState(trigger, !isExpanded);
+  });
+})();
+
+</script>
+</html>
